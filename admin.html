@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard – Kavindha Osu Sala</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="admin-layout">
+
+  <!-- Admin Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="admin-sidebar-header">
+      <span style="font-size:1.8rem;display:block;margin-bottom:8px">🌿</span>
+      <span class="admin-brand">KAVINDHA OSU SALA</span>
+      <span class="admin-brand-sub">Admin Panel</span>
+    </div>
+    <nav class="admin-nav">
+      <div class="admin-nav-section">
+        <span class="admin-nav-section-title">Main</span>
+        <div class="admin-nav-link active" data-panel="panel-dashboard"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></div>
+        <div class="admin-nav-link" data-panel="panel-analytics"><i class="fas fa-chart-line"></i><span>Analytics</span></div>
+      </div>
+      <div class="admin-nav-section">
+        <span class="admin-nav-section-title">Catalog</span>
+        <div class="admin-nav-link" data-panel="panel-products"><i class="fas fa-box"></i><span>Products</span></div>
+        <div class="admin-nav-link" data-panel="panel-categories"><i class="fas fa-tags"></i><span>Categories</span></div>
+        <div class="admin-nav-link" data-panel="panel-inventory"><i class="fas fa-warehouse"></i><span>Inventory</span></div>
+      </div>
+      <div class="admin-nav-section">
+        <span class="admin-nav-section-title">Sales</span>
+        <div class="admin-nav-link" data-panel="panel-orders"><i class="fas fa-shopping-bag"></i><span>Orders</span></div>
+        <div class="admin-nav-link" data-panel="panel-payments"><i class="fas fa-credit-card"></i><span>Payments</span></div>
+      </div>
+      <div class="admin-nav-section">
+        <span class="admin-nav-section-title">Customers</span>
+        <div class="admin-nav-link" data-panel="panel-users"><i class="fas fa-users"></i><span>Users</span></div>
+        <div class="admin-nav-link" data-panel="panel-reviews"><i class="fas fa-star"></i><span>Reviews</span></div>
+        <div class="admin-nav-link" data-panel="panel-messages"><i class="fas fa-envelope"></i><span>Messages</span></div>
+      </div>
+      <div class="admin-nav-section">
+        <span class="admin-nav-section-title">Content</span>
+        <div class="admin-nav-link" data-panel="panel-banners"><i class="fas fa-image"></i><span>Banners</span></div>
+        <div class="admin-nav-link" data-panel="panel-settings"><i class="fas fa-cog"></i><span>Settings</span></div>
+      </div>
+      <div style="padding:16px 12px;border-top:1px solid rgba(255,255,255,0.08);margin-top:12px">
+        <a href="index.html" style="display:flex;align-items:center;gap:12px;color:rgba(255,255,255,0.5);font-size:13px;text-decoration:none"><i class="fas fa-external-link-alt"></i> View Store</a>
+        <div style="display:flex;align-items:center;gap:12px;color:rgba(255,255,255,0.5);font-size:13px;cursor:pointer;margin-top:10px" onclick="window.location.href='login.html'"><i class="fas fa-sign-out-alt"></i> Sign Out</div>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- Admin Main -->
+  <div class="admin-main">
+    <!-- Topbar -->
+    <div class="admin-topbar">
+      <h2 id="admin-panel-title">Dashboard</h2>
+      <div style="display:flex;align-items:center;gap:16px">
+        <div style="position:relative">
+          <input type="text" placeholder="Search..." style="padding:8px 14px 8px 36px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px;outline:none;width:200px">
+          <i class="fas fa-search" style="position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--text-light);font-size:13px"></i>
+        </div>
+        <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--forest-green),var(--sage-green));display:flex;align-items:center;justify-content:center;color:white;font-weight:600;cursor:pointer">A</div>
+        <div style="font-size:13px;color:var(--text-mid)">Admin Kavindha</div>
+      </div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="admin-panel active" id="panel-dashboard">
+      <div class="admin-stats-grid">
+        <div class="admin-stat-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="admin-stat-val">LKR 284k</div><div class="admin-stat-label">Total Revenue</div><div class="admin-stat-trend up">↑ 23% vs last month</div></div>
+            <div style="width:44px;height:44px;background:rgba(45,90,61,0.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--forest-green)"><i class="fas fa-rupee-sign"></i></div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="admin-stat-val">1,284</div><div class="admin-stat-label">Total Orders</div><div class="admin-stat-trend up">↑ 12% vs last month</div></div>
+            <div style="width:44px;height:44px;background:rgba(201,168,76,0.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:var(--gold)"><i class="fas fa-shopping-bag"></i></div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="admin-stat-val">3,847</div><div class="admin-stat-label">Total Customers</div><div class="admin-stat-trend up">↑ 8% vs last month</div></div>
+            <div style="width:44px;height:44px;background:rgba(45,100,180,0.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:#2d64b4"><i class="fas fa-users"></i></div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="admin-stat-val">246</div><div class="admin-stat-label">Active Products</div><div class="admin-stat-trend down">↓ 3 low stock alerts</div></div>
+            <div style="width:44px;height:44px;background:rgba(224,82,82,0.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;color:#e05252"><i class="fas fa-box"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chart -->
+      <div class="admin-chart-area">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <h3>Monthly Revenue 2025</h3>
+          <select style="padding:6px 12px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px;outline:none">
+            <option>2025</option><option>2024</option>
+          </select>
+        </div>
+        <div id="admin-chart"></div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <!-- Recent Orders -->
+        <div class="admin-table-card">
+          <div class="admin-table-header"><h3>Recent Orders</h3><button class="btn btn-primary btn-sm" onclick="switchAdminPanel('panel-orders')">View All</button></div>
+          <table class="data-table">
+            <thead><tr><th>Order #</th><th>Customer</th><th>Total</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td><strong>KOS-20250514</strong></td><td>Nimali P.</td><td>LKR 4,149</td><td><span class="status-badge status-pending">Pending</span></td></tr>
+              <tr><td><strong>KOS-20250513</strong></td><td>Roshan F.</td><td>LKR 2,200</td><td><span class="status-badge status-processing">Processing</span></td></tr>
+              <tr><td><strong>KOS-20250512</strong></td><td>Chamari S.</td><td>LKR 6,800</td><td><span class="status-badge status-shipped">Shipped</span></td></tr>
+              <tr><td><strong>KOS-20250511</strong></td><td>Kasun P.</td><td>LKR 1,499</td><td><span class="status-badge status-delivered">Delivered</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- Top Products -->
+        <div class="admin-table-card">
+          <div class="admin-table-header"><h3>Top Selling Products</h3></div>
+          <table class="data-table">
+            <thead><tr><th>Product</th><th>Sold</th><th>Revenue</th></tr></thead>
+            <tbody>
+              <tr><td>Chyawanprash Premium</td><td>312</td><td>LKR 686k</td></tr>
+              <tr><td>Triphala Powder</td><td>280</td><td>LKR 238k</td></tr>
+              <tr><td>Kumkumadi Serum</td><td>234</td><td>LKR 620k</td></tr>
+              <tr><td>Tulsi Ginger Tea</td><td>189</td><td>LKR 104k</td></tr>
+              <tr><td>Neem & Coconut Oil</td><td>124</td><td>LKR 186k</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Low Stock Alert -->
+      <div style="background:rgba(224,82,82,0.06);border:1px solid rgba(224,82,82,0.2);border-radius:var(--radius-lg);padding:20px;margin-top:24px">
+        <h3 style="color:#e05252;font-size:1rem;margin-bottom:12px"><i class="fas fa-exclamation-triangle"></i> Low Stock Alerts</h3>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div style="background:white;border-radius:var(--radius-md);padding:12px 16px;font-size:13px;border-left:3px solid #e05252"><strong>Pancha Karma Kit</strong> – 5 units left</div>
+          <div style="background:white;border-radius:var(--radius-md);padding:12px 16px;font-size:13px;border-left:3px solid var(--gold)"><strong>Kumkumadi Serum</strong> – 8 units left</div>
+          <div style="background:white;border-radius:var(--radius-md);padding:12px 16px;font-size:13px;border-left:3px solid var(--gold)"><strong>Sesame Body Oil</strong> – 9 units left</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS PANEL -->
+    <div class="admin-panel" id="panel-products">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <h2 style="font-family:var(--font-heading);color:var(--dark-green)">Products Management</h2>
+        <button class="btn btn-primary" onclick="document.getElementById('add-product-modal').classList.add('active')"><i class="fas fa-plus"></i> Add Product</button>
+      </div>
+      <div style="display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap">
+        <input type="text" placeholder="Search products..." style="flex:1;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px;outline:none;min-width:200px">
+        <select style="padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px;outline:none">
+          <option>All Categories</option><option>Herbal Oils</option><option>Herbal Powders</option><option>Ayurvedic Medicines</option><option>Herbal Teas</option><option>Skin Care</option>
+        </select>
+        <select style="padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px;outline:none">
+          <option>All Status</option><option>Active</option><option>Inactive</option>
+        </select>
+      </div>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>Image</th><th>Product Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td><div style="width:40px;height:40px;background:linear-gradient(135deg,#d4ede0,#a8c5b0);border-radius:8px;display:flex;align-items:center;justify-content:center">🫙</div></td><td><strong>Neem & Coconut Herbal Oil</strong><br><small style="color:var(--text-light)">SKU: KOS-OIL-001</small></td><td>Herbal Oils</td><td>LKR 1,499</td><td><span class="stock-ok">48 units</span></td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Edit product','info')"><i class="fas fa-edit"></i></div><div class="action-view" onclick="window.open('product-detail.html','_blank')"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('Neem & Coconut Herbal Oil')"><i class="fas fa-trash"></i></div></div></td></tr>
+            <tr><td><div style="width:40px;height:40px;background:linear-gradient(135deg,#e8dfc8,#c8b890);border-radius:8px;display:flex;align-items:center;justify-content:center">🌿</div></td><td><strong>Triphala Powder</strong><br><small style="color:var(--text-light)">SKU: KOS-PWD-001</small></td><td>Herbal Powders</td><td>LKR 850</td><td><span class="stock-ok">120 units</span></td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Edit product','info')"><i class="fas fa-edit"></i></div><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('Triphala Powder')"><i class="fas fa-trash"></i></div></div></td></tr>
+            <tr><td><div style="width:40px;height:40px;background:linear-gradient(135deg,#2d5a3d,#6b9e7a);border-radius:8px;display:flex;align-items:center;justify-content:center">💊</div></td><td><strong>Chyawanprash Premium</strong><br><small style="color:var(--text-light)">SKU: KOS-MED-001</small></td><td>Ayurvedic Medicines</td><td>LKR 2,200</td><td><span class="stock-ok">60 units</span></td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Edit product','info')"><i class="fas fa-edit"></i></div><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('Chyawanprash Premium')"><i class="fas fa-trash"></i></div></div></td></tr>
+            <tr><td><div style="width:40px;height:40px;background:linear-gradient(135deg,#f7e8d0,#e8c880);border-radius:8px;display:flex;align-items:center;justify-content:center">✨</div></td><td><strong>Kumkumadi Brightening Serum</strong><br><small style="color:var(--text-light)">SKU: KOS-SKN-001</small></td><td>Skin Care</td><td>LKR 2,650</td><td><span class="stock-low">8 units ⚠️</span></td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Edit product','info')"><i class="fas fa-edit"></i></div><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('Kumkumadi Serum')"><i class="fas fa-trash"></i></div></div></td></tr>
+            <tr><td><div style="width:40px;height:40px;background:linear-gradient(135deg,#1a3325,#2d5a3d);border-radius:8px;display:flex;align-items:center;justify-content:center">🧘</div></td><td><strong>Pancha Karma Detox Kit</strong><br><small style="color:var(--text-light)">SKU: KOS-WEL-001</small></td><td>Wellness Products</td><td>LKR 3,800</td><td><span class="stock-low">5 units ⚠️</span></td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Edit product','info')"><i class="fas fa-edit"></i></div><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('Pancha Karma Kit')"><i class="fas fa-trash"></i></div></div></td></tr>
+          </tbody>
+        </table>
+        <div style="padding:16px 20px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #f0ede6">
+          <span style="font-size:13px;color:var(--text-light)">Showing 5 of 246 products</span>
+          <div class="pagination" style="margin:0"><div class="page-btn active">1</div><div class="page-btn">2</div><div class="page-btn">3</div><div class="page-btn"><i class="fas fa-chevron-right"></i></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORDERS PANEL -->
+    <div class="admin-panel" id="panel-orders">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <h2 style="font-family:var(--font-heading);color:var(--dark-green)">Orders Management</h2>
+        <button class="btn btn-outline btn-sm" onclick="showToast('Exporting orders to CSV...','info')"><i class="fas fa-download"></i> Export CSV</button>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px">
+        <div style="background:var(--white);border-radius:var(--radius-md);padding:16px;text-align:center;box-shadow:var(--shadow-sm)"><div style="font-size:1.4rem;font-weight:700;color:var(--dark-green)">24</div><div style="font-size:12px;color:var(--text-light)">Pending</div></div>
+        <div style="background:var(--white);border-radius:var(--radius-md);padding:16px;text-align:center;box-shadow:var(--shadow-sm)"><div style="font-size:1.4rem;font-weight:700;color:var(--gold)">18</div><div style="font-size:12px;color:var(--text-light)">Processing</div></div>
+        <div style="background:var(--white);border-radius:var(--radius-md);padding:16px;text-align:center;box-shadow:var(--shadow-sm)"><div style="font-size:1.4rem;font-weight:700;color:#2d64b4">42</div><div style="font-size:12px;color:var(--text-light)">Shipped</div></div>
+        <div style="background:var(--white);border-radius:var(--radius-md);padding:16px;text-align:center;box-shadow:var(--shadow-sm)"><div style="font-size:1.4rem;font-weight:700;color:#3aaa6a">1,200</div><div style="font-size:12px;color:var(--text-light)">Delivered</div></div>
+      </div>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>Order #</th><th>Customer</th><th>Date</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td><strong>KOS-20250514-001</strong></td><td>Nimali Perera<br><small>nimali@email.com</small></td><td>14 May 2025</td><td>3</td><td>LKR 4,149</td><td><span class="status-badge status-delivered">Paid</span></td><td><select onchange="updateOrderStatus(this,'KOS-20250514-001')" style="padding:4px 8px;border:1px solid #e0ded6;border-radius:6px;font-size:12px;outline:none"><option>Pending</option><option>Processing</option><option>Shipped</option><option selected>Delivered</option><option>Cancelled</option></select></td><td><div class="action-btns"><div class="action-view" onclick="showToast('Order details modal','info')"><i class="fas fa-eye"></i></div><div class="action-edit" onclick="showToast('Invoice generated','success')"><i class="fas fa-file-invoice"></i></div></div></td></tr>
+            <tr><td><strong>KOS-20250513-002</strong></td><td>Roshan Fernando<br><small>roshan@email.com</small></td><td>13 May 2025</td><td>1</td><td>LKR 2,200</td><td><span class="status-badge status-processing">COD</span></td><td><select onchange="updateOrderStatus(this,'KOS-20250513-002')" style="padding:4px 8px;border:1px solid #e0ded6;border-radius:6px;font-size:12px;outline:none"><option>Pending</option><option selected>Processing</option><option>Shipped</option><option>Delivered</option><option>Cancelled</option></select></td><td><div class="action-btns"><div class="action-view" onclick="showToast('Order details modal','info')"><i class="fas fa-eye"></i></div><div class="action-edit"><i class="fas fa-file-invoice"></i></div></div></td></tr>
+            <tr><td><strong>KOS-20250512-003</strong></td><td>Chamari Silva<br><small>chamari@email.com</small></td><td>12 May 2025</td><td>4</td><td>LKR 8,450</td><td><span class="status-badge status-delivered">Paid</span></td><td><select onchange="updateOrderStatus(this,'KOS-20250512-003')" style="padding:4px 8px;border:1px solid #e0ded6;border-radius:6px;font-size:12px;outline:none"><option>Pending</option><option>Processing</option><option selected>Shipped</option><option>Delivered</option><option>Cancelled</option></select></td><td><div class="action-btns"><div class="action-view" onclick="showToast('Order details modal','info')"><i class="fas fa-eye"></i></div><div class="action-edit"><i class="fas fa-file-invoice"></i></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- USERS PANEL -->
+    <div class="admin-panel" id="panel-users">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+        <h2 style="font-family:var(--font-heading);color:var(--dark-green)">User Management</h2>
+        <span style="font-size:13px;color:var(--text-light)">3,847 registered users</span>
+      </div>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Orders</th><th>Joined</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td>#001</td><td><strong>Saman Kumara</strong></td><td>user@test.com</td><td>+94 77 123 4567</td><td>12</td><td>Jan 2024</td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-view" onclick="showToast('User profile','info')"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('user account')"><i class="fas fa-ban"></i></div></div></td></tr>
+            <tr><td>#002</td><td><strong>Nimali Perera</strong></td><td>nimali@email.com</td><td>+94 71 234 5678</td><td>8</td><td>Feb 2024</td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('user account')"><i class="fas fa-ban"></i></div></div></td></tr>
+            <tr><td>#003</td><td><strong>Roshan Fernando</strong></td><td>roshan@email.com</td><td>+94 77 345 6789</td><td>5</td><td>Mar 2024</td><td><span class="status-badge status-delivered">Active</span></td><td><div class="action-btns"><div class="action-view"><i class="fas fa-eye"></i></div><div class="action-delete" onclick="confirmDelete('user account')"><i class="fas fa-ban"></i></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- INVENTORY PANEL -->
+    <div class="admin-panel" id="panel-inventory">
+      <h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:24px">Inventory Management</h2>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>Product</th><th>SKU</th><th>Current Stock</th><th>Min Alert</th><th>Status</th><th>Update Stock</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Neem & Coconut Herbal Oil</strong></td><td>KOS-OIL-001</td><td>48</td><td>10</td><td><span class="status-badge status-delivered">OK</span></td><td><div style="display:flex;gap:8px;align-items:center"><input type="number" value="48" style="width:70px;padding:6px;border:1px solid #e0ded6;border-radius:6px;font-size:13px;text-align:center"><button onclick="showToast('Stock updated!','success')" class="btn btn-primary btn-sm">Update</button></div></td></tr>
+            <tr><td><strong>Kumkumadi Brightening Serum</strong></td><td>KOS-SKN-001</td><td>8</td><td>10</td><td><span class="status-badge status-cancelled">Low Stock</span></td><td><div style="display:flex;gap:8px;align-items:center"><input type="number" value="8" style="width:70px;padding:6px;border:1px solid #e0ded6;border-radius:6px;font-size:13px;text-align:center"><button onclick="showToast('Stock updated!','success')" class="btn btn-primary btn-sm">Update</button></div></td></tr>
+            <tr><td><strong>Pancha Karma Detox Kit</strong></td><td>KOS-WEL-001</td><td>5</td><td>10</td><td><span class="status-badge status-cancelled">Critical</span></td><td><div style="display:flex;gap:8px;align-items:center"><input type="number" value="5" style="width:70px;padding:6px;border:1px solid #e0ded6;border-radius:6px;font-size:13px;text-align:center"><button onclick="showToast('Stock updated!','success')" class="btn btn-primary btn-sm">Update</button></div></td></tr>
+            <tr><td><strong>Triphala Powder</strong></td><td>KOS-PWD-001</td><td>120</td><td>20</td><td><span class="status-badge status-delivered">OK</span></td><td><div style="display:flex;gap:8px;align-items:center"><input type="number" value="120" style="width:70px;padding:6px;border:1px solid #e0ded6;border-radius:6px;font-size:13px;text-align:center"><button onclick="showToast('Stock updated!','success')" class="btn btn-primary btn-sm">Update</button></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- MESSAGES PANEL -->
+    <div class="admin-panel" id="panel-messages">
+      <h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:24px">Contact Messages</h2>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>Name</th><th>Email</th><th>Subject</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Dilani W.</strong></td><td>dilani@email.com</td><td>Product inquiry – Neem Oil</td><td>14 May 2025</td><td><span class="status-badge status-pending">Unread</span></td><td><div class="action-btns"><div class="action-view" onclick="showToast('Message: Hi, I wanted to ask about the Neem Oil...','info')"><i class="fas fa-eye"></i></div><div class="action-edit" onclick="showToast('Reply sent!','success')"><i class="fas fa-reply"></i></div></div></td></tr>
+            <tr><td><strong>Kasun P.</strong></td><td>kasun@email.com</td><td>Wholesale pricing request</td><td>12 May 2025</td><td><span class="status-badge status-delivered">Replied</span></td><td><div class="action-btns"><div class="action-view"><i class="fas fa-eye"></i></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- REVIEWS PANEL -->
+    <div class="admin-panel" id="panel-reviews">
+      <h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:24px">Reviews Management</h2>
+      <div class="admin-table-card">
+        <table class="data-table">
+          <thead><tr><th>Reviewer</th><th>Product</th><th>Rating</th><th>Review</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Nimali P.</strong></td><td>Triphala Powder</td><td style="color:var(--gold)">★★★★★</td><td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">"Best Triphala I have ever used!"</td><td>10 May 2025</td><td><span class="status-badge status-delivered">Approved</span></td><td><div class="action-btns"><div class="action-delete" onclick="confirmDelete('review')"><i class="fas fa-trash"></i></div></div></td></tr>
+            <tr><td><strong>Anon User</strong></td><td>Chyawanprash</td><td style="color:var(--gold)">★★★☆☆</td><td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">"Good product but packaging could be better"</td><td>8 May 2025</td><td><span class="status-badge status-pending">Pending</span></td><td><div class="action-btns"><div class="action-edit" onclick="showToast('Review approved!','success')"><i class="fas fa-check"></i></div><div class="action-delete" onclick="confirmDelete('review')"><i class="fas fa-trash"></i></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- SETTINGS PANEL -->
+    <div class="admin-panel" id="panel-settings">
+      <h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:24px">Site Settings</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+        <div style="background:var(--white);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)">
+          <h3 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">General Settings</h3>
+          <div class="form-group" style="margin-bottom:14px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Site Name</label><input type="text" value="Kavindha Osu Sala" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group" style="margin-bottom:14px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Contact Email</label><input type="email" value="info@kavindha.lk" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group" style="margin-bottom:14px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Phone Number</label><input type="tel" value="+94 77 123 4567" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group" style="margin-bottom:20px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Address</label><textarea rows="2" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none;resize:vertical;font-family:inherit">45/B, Peradeniya Road, Kandy 20000</textarea></div>
+          <button class="btn btn-primary" onclick="showToast('Settings saved!','success')">Save Settings</button>
+        </div>
+        <div style="background:var(--white);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)">
+          <h3 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">Shipping & Orders</h3>
+          <div class="form-group" style="margin-bottom:14px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Free Shipping Minimum (LKR)</label><input type="number" value="5000" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group" style="margin-bottom:14px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Standard Shipping Fee (LKR)</label><input type="number" value="350" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group" style="margin-bottom:20px"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">WhatsApp Number</label><input type="text" value="+94771234567" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <button class="btn btn-primary" onclick="showToast('Shipping settings saved!','success')">Save Settings</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Other empty panels -->
+    <div class="admin-panel" id="panel-analytics"><h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">Analytics</h2><div id="admin-chart-2"></div></div>
+    <div class="admin-panel" id="panel-categories"><h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">Categories</h2><p style="color:var(--text-light)">Category management interface. Add, edit, and reorder product categories.</p></div>
+    <div class="admin-panel" id="panel-payments"><h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">Payments</h2><p style="color:var(--text-light)">Payment transaction history and management.</p></div>
+    <div class="admin-panel" id="panel-banners"><h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:20px">Banner Management</h2><p style="color:var(--text-light)">Upload and manage homepage banners and promotional images.</p><div style="margin-top:20px"><button class="btn btn-primary" onclick="showToast('Banner upload feature - integrate with file upload','info')"><i class="fas fa-upload"></i> Upload Banner</button></div></div>
+  </div>
+</div>
+
+<!-- Add Product Modal -->
+<div class="modal-overlay" id="add-product-modal">
+  <div class="modal-box" style="max-width:600px">
+    <div class="modal-close" onclick="document.getElementById('add-product-modal').classList.remove('active')"><i class="fas fa-times"></i></div>
+    <div style="padding:36px">
+      <h2 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:24px">Add New Product</h2>
+      <form id="admin-product-form">
+        <div class="form-grid" style="margin-bottom:14px">
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Product Name *</label><input type="text" name="name" required style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Category *</label><select name="category_id" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"><option value="1">Herbal Oils</option><option value="2">Herbal Powders</option><option value="3">Ayurvedic Medicines</option><option value="4">Herbal Teas</option><option value="5">Wellness Products</option><option value="6">Skin Care</option></select></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Price (LKR) *</label><input type="number" name="price" required style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Sale Price</label><input type="number" name="sale_price" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Stock Qty *</label><input type="number" name="stock_qty" required style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">SKU</label><input type="text" name="sku" placeholder="KOS-CAT-001" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"></div>
+          <div class="form-group full"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Description *</label><textarea name="description" rows="3" required style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none;resize:vertical;font-family:inherit"></textarea></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Badge</label><select name="badge" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:14px;outline:none"><option value="">None</option><option value="new">New</option><option value="sale">Sale</option><option value="hot">Hot</option><option value="organic">Organic</option></select></div>
+          <div class="form-group"><label style="font-size:13px;font-weight:500;display:block;margin-bottom:6px">Product Image</label><input type="file" name="image" accept="image/*" class="img-preview-input" data-preview="product-preview" style="width:100%;padding:10px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);font-size:13px"></div>
+        </div>
+        <div style="display:flex;gap:12px">
+          <button type="submit" class="btn btn-primary">Add Product <i class="fas fa-plus"></i></button>
+          <button type="button" class="btn btn-outline" onclick="document.getElementById('add-product-modal').classList.remove('active')">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+function switchAdminPanel(id) {
+  document.querySelectorAll('.admin-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.admin-nav-link').forEach(l => l.classList.remove('active'));
+  document.getElementById(id)?.classList.add('active');
+  document.querySelector(`[data-panel="${id}"]`)?.classList.add('active');
+  const title = document.getElementById('admin-panel-title');
+  const link = document.querySelector(`[data-panel="${id}"] span`);
+  if (title && link) title.textContent = link.textContent;
+}
+function confirmDelete(name) {
+  if (confirm(`Are you sure you want to delete "${name}"?`)) showToast(`"${name}" deleted successfully`, 'success');
+}
+function updateOrderStatus(select, orderId) {
+  showToast(`Order ${orderId} status updated to: ${select.value}`, 'success');
+}
+// Render chart for analytics panel too
+document.addEventListener('DOMContentLoaded', () => {
+  renderAdminChart();
+  // Also render in analytics panel if it exists
+  const c2 = document.getElementById('admin-chart-2');
+  if (c2) {
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const values = [42000,56000,38000,72000,65000,88000,95000,78000,110000,98000,130000,142000];
+    const max = Math.max(...values);
+    c2.innerHTML = `<div class="chart-bars">${months.map((m,i)=>`<div class="chart-bar-wrap"><div class="chart-bar-val">LKR ${(values[i]/1000).toFixed(0)}k</div><div class="chart-bar" style="height:${(values[i]/max)*160}px"></div><div class="chart-bar-label">${m}</div></div>`).join('')}</div>`;
+  }
+});
+</script>
+</body>
+</html>

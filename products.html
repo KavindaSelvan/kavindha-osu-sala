@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Products – Kavindha Osu Sala | Ayurvedic Shop</title>
+<meta name="description" content="Browse our full collection of authentic Ayurvedic products. Herbal oils, powders, teas, medicines, skin care and wellness products.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+.chip-btn{padding:8px 20px;border-radius:100px;border:1.5px solid #e0ded6;background:var(--white);font-size:13px;font-weight:500;color:var(--text-mid);cursor:pointer;transition:all .3s;font-family:var(--font-body)}
+.chip-btn:hover,.chip-btn.active-chip{background:var(--dark-green);color:var(--white);border-color:var(--dark-green)}
+.cat-card{position:relative;border-radius:var(--radius-lg);overflow:hidden;height:160px;cursor:pointer;transition:var(--transition)}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.cat-card:hover img{transform:scale(1.07)}
+.cat-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,28,18,.85) 0%,rgba(10,28,18,.2) 60%,transparent 100%);display:flex;align-items:flex-end;padding:16px}
+.cat-card-label{color:#fff;font-family:var(--font-heading);font-size:1.05rem;font-weight:600}
+.cat-card-count{font-size:11px;color:rgba(255,255,255,.65);margin-top:2px}
+.product-img-real{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.product-card:hover .product-img-real{transform:scale(1.08)}
+</style>
+</head>
+<body>
+
+<div class="top-bar">🌿 Free shipping on orders over LKR 5,000 &nbsp;|&nbsp; <a href="tel:+94771234567">📞 +94 77 123 4567</a> &nbsp;|&nbsp; Use <strong>AYUR10</strong> for 10% off!</div>
+
+<nav class="navbar scrolled">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">🌿</div>
+      <div class="logo-text"><span class="brand-name">KAVINDHA</span><span class="brand-sub">Osu Sala</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="nav-icon-btn"><i class="fas fa-user"></i></a>
+      <a href="cart.html" class="nav-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+      <a href="login.html" class="btn btn-primary btn-sm" style="margin-left:8px">Sign In</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-close" id="mobile-close"><i class="fas fa-times"></i></div>
+  <a href="index.html">Home</a><a href="products.html">Products</a>
+  <a href="about.html">About Us</a><a href="contact.html">Contact</a>
+  <a href="login.html">Login / Register</a><a href="cart.html">🛒 Cart</a>
+</div>
+
+<section class="page-hero">
+  <h1>All Products</h1>
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Products</span></div>
+</section>
+
+<!-- Category Image Cards -->
+<section style="background:var(--white);padding:40px 0 0">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:32px">
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"herbal-oils\"]'),'herbal-oils')">
+        <img src="images/herbal-oils-category.png" alt="Herbal Oils">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Herbal Oils</div><div class="cat-card-count">28 Products</div></div>
+        </div>
+      </div>
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"herbal-powders\"]'),'herbal-powders')">
+        <img src="images/ashwagandha-powder.png" alt="Herbal Powders">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Herbal Powders</div><div class="cat-card-count">45 Products</div></div>
+        </div>
+      </div>
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"ayurvedic-medicines\"]'),'ayurvedic-medicines')">
+        <img src="images/ayurvedic-medicines-category.png" alt="Ayurvedic Medicines">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Ayurvedic Medicines</div><div class="cat-card-count">62 Products</div></div>
+        </div>
+      </div>
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"herbal-teas\"]'),'herbal-teas')">
+        <img src="images/tulsi-ginger-tea.png" alt="Herbal Teas">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Herbal Teas</div><div class="cat-card-count">33 Products</div></div>
+        </div>
+      </div>
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"wellness-products\"]'),'wellness-products')">
+        <img src="images/wellness-category.png" alt="Wellness Products">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Wellness Products</div><div class="cat-card-count">41 Products</div></div>
+        </div>
+      </div>
+
+      <div class="cat-card" onclick="filterChip(document.querySelector('.chip-btn[data-cat=\"skin-care\"]'),'skin-care')">
+        <img src="images/skincare-category.png" alt="Skin Care">
+        <div class="cat-card-overlay">
+          <div><div class="cat-card-label">Skin Care</div><div class="cat-card-count">37 Products</div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Main Products Section -->
+<section class="products-page">
+  <div class="container">
+
+    <!-- Chip Filters -->
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px">
+      <button class="chip-btn active-chip" data-cat="all" onclick="filterChip(this,'all')">All Products</button>
+      <button class="chip-btn" data-cat="herbal-oils" onclick="filterChip(this,'herbal-oils')">🫙 Herbal Oils</button>
+      <button class="chip-btn" data-cat="herbal-powders" onclick="filterChip(this,'herbal-powders')">🌿 Herbal Powders</button>
+      <button class="chip-btn" data-cat="ayurvedic-medicines" onclick="filterChip(this,'ayurvedic-medicines')">💊 Medicines</button>
+      <button class="chip-btn" data-cat="herbal-teas" onclick="filterChip(this,'herbal-teas')">🍵 Herbal Teas</button>
+      <button class="chip-btn" data-cat="wellness-products" onclick="filterChip(this,'wellness-products')">🧘 Wellness</button>
+      <button class="chip-btn" data-cat="skin-care" onclick="filterChip(this,'skin-care')">✨ Skin Care</button>
+    </div>
+
+    <div class="products-layout">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-title"><i class="fas fa-search"></i> Search</div>
+          <div style="display:flex;align-items:center;gap:8px;background:var(--cream);padding:10px 14px;border-radius:var(--radius-md)">
+            <i class="fas fa-search" style="color:var(--text-light)"></i>
+            <input type="text" id="sidebar-search" placeholder="Search products..."
+              style="border:none;background:transparent;outline:none;font-size:14px;width:100%;font-family:inherit"
+              oninput="liveSearch(this.value)">
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <div class="sidebar-title"><i class="fas fa-list"></i> Categories</div>
+          <div class="filter-list">
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="herbal-oils"> 🫙 Herbal Oils <span class="filter-count">28</span></label>
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="herbal-powders"> 🌿 Herbal Powders <span class="filter-count">45</span></label>
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="ayurvedic-medicines"> 💊 Medicines <span class="filter-count">62</span></label>
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="herbal-teas"> 🍵 Herbal Teas <span class="filter-count">33</span></label>
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="wellness-products"> 🧘 Wellness <span class="filter-count">41</span></label>
+            <label class="filter-item"><input type="checkbox" class="cat-filter" value="skin-care"> ✨ Skin Care <span class="filter-count">37</span></label>
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <div class="sidebar-title"><i class="fas fa-tag"></i> Price Range</div>
+          <div class="price-range">
+            <input type="range" id="price-range" min="0" max="10000" value="10000" step="100" oninput="filterByPrice(this.value)">
+            <div class="price-values"><span>LKR 0</span><span id="price-max">LKR 10,000</span></div>
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <div class="sidebar-title"><i class="fas fa-star"></i> Min Rating</div>
+          <div class="filter-list">
+            <label class="filter-item"><input type="radio" name="rating" value="5" onchange="filterRating(5)"> <span style="color:var(--gold)">★★★★★</span> 5 stars</label>
+            <label class="filter-item"><input type="radio" name="rating" value="4" onchange="filterRating(4)"> <span style="color:var(--gold)">★★★★☆</span> 4+ stars</label>
+            <label class="filter-item"><input type="radio" name="rating" value="3" onchange="filterRating(3)"> <span style="color:var(--gold)">★★★☆☆</span> 3+ stars</label>
+            <label class="filter-item"><input type="radio" name="rating" value="0" checked onchange="filterRating(0)"> All Ratings</label>
+          </div>
+        </div>
+        <button class="btn btn-outline" style="width:100%;justify-content:center;margin-top:4px" onclick="resetFilters()">
+          <i class="fas fa-redo"></i> Reset Filters
+        </button>
+      </aside>
+
+      <!-- Products Main -->
+      <div class="products-main">
+        <div class="products-toolbar">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="product-search-top" placeholder="Search products..." oninput="liveSearch(this.value)">
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span id="results-count" style="font-size:13px;color:var(--text-light)">Showing 12 products</span>
+            <select class="sort-select" id="sort-select" onchange="sortProducts(this.value)">
+              <option value="default">Sort: Default</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="name-asc">Name: A–Z</option>
+              <option value="rating">Top Rated</option>
+            </select>
+            <div class="view-toggle">
+              <div class="view-btn active" onclick="setView('grid',this)" title="Grid"><i class="fas fa-th"></i></div>
+              <div class="view-btn" onclick="setView('list',this)" title="List"><i class="fas fa-list"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid-page" id="products-grid">
+
+          <!-- 1. Neem & Coconut Herbal Oil -->
+          <div class="product-card" data-category="herbal-oils" data-name="neem coconut herbal oil" data-price="1499" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/herbal-oils-category.png" alt="Neem & Coconut Herbal Oil">
+              <span class="product-badge badge-sale">Sale</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="1" onclick="toggleWishlist('1','Neem & Coconut Herbal Oil')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('1','Neem & Coconut Herbal Oil',1499,'herbal-oils-category.png','Cold-pressed neem and coconut oil with 12 Ayurvedic herbs for hair growth and scalp nourishment.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Oils</div>
+              <div class="product-name"><a href="product-detail.html">Neem & Coconut Herbal Oil</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(124)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 1,850</span>LKR 1,499</div>
+                <div class="add-to-cart-btn" onclick="addToCart('1','Neem & Coconut Herbal Oil',1499,'herbal-oils-category.png','Herbal Oils')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Sesame & Turmeric Body Oil -->
+          <div class="product-card" data-category="herbal-oils" data-name="sesame turmeric body oil" data-price="1650" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/skincare-category.png" alt="Sesame & Turmeric Body Oil">
+              <span class="product-badge badge-new">New</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="2" onclick="toggleWishlist('2','Sesame & Turmeric Body Oil')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('2','Sesame & Turmeric Body Oil',1650,'skincare-category.png','Warm healing sesame oil with turmeric for Abhyanga daily self-massage.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Oils</div>
+              <div class="product-name"><a href="product-detail.html">Sesame & Turmeric Body Oil</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(87)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 1,650</div>
+                <div class="add-to-cart-btn" onclick="addToCart('2','Sesame & Turmeric Body Oil',1650,'skincare-category.png','Herbal Oils')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Triphala Powder -->
+          <div class="product-card" data-category="herbal-powders" data-name="triphala powder" data-price="850" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/triphala-powder.png" alt="Triphala Powder">
+              <span class="product-badge badge-hot">Hot</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="3" onclick="toggleWishlist('3','Triphala Powder')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('3','Triphala Powder',850,'images/triphala-powder.png','Pure Triphala – the king of Ayurvedic formulations. A blend of three powerful fruits.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Powders</div>
+              <div class="product-name"><a href="product-detail.html">Triphala Powder</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(203)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 850</div>
+                <div class="add-to-cart-btn" onclick="addToCart('3','Triphala Powder',850,'images/triphala-powder.png','Herbal Powders')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Ashwagandha Root Powder -->
+          <div class="product-card" data-category="herbal-powders" data-name="ashwagandha root powder" data-price="980" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/ashwagandha-powder.png" alt="Ashwagandha Root Powder">
+              <span class="product-badge badge-sale">Sale</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="4" onclick="toggleWishlist('4','Ashwagandha Root Powder')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('4','Ashwagandha Root Powder',980,'ashwagandha-powder.png','Premium Sri Lankan certified organic Ashwagandha root powder for stress relief and energy balance.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Powders</div>
+              <div class="product-name"><a href="product-detail.html">Ashwagandha Root Powder</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(156)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 1,200</span>LKR 980</div>
+                <div class="add-to-cart-btn" onclick="addToCart('4','Ashwagandha Root Powder',980,'ashwagandha-powder.png','Herbal Powders')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Chyawanprash -->
+          <div class="product-card" data-category="ayurvedic-medicines" data-name="chyawanprash premium" data-price="2200" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/ayurvedic-medicines-category.png" alt="Chyawanprash Premium">
+              <span class="product-badge badge-hot">Hot</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="5" onclick="toggleWishlist('5','Chyawanprash Premium')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('5','Chyawanprash Premium',2200,'ayurvedic-medicines-category.png','Classical Ayurvedic formulation with 40+ herbs. The ultimate immunity booster rooted in 5000 years of tradition.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Ayurvedic Medicines</div>
+              <div class="product-name"><a href="product-detail.html">Chyawanprash Premium</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(312)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 2,200</div>
+                <div class="add-to-cart-btn" onclick="addToCart('5','Chyawanprash Premium',2200,'ayurvedic-medicines-category.png','Ayurvedic Medicines')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Tulsi Ginger Wellness Tea -->
+          <div class="product-card" data-category="herbal-teas" data-name="tulsi ginger wellness tea" data-price="549" data-rating="4">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/tulsi-ginger-tea.png" alt="Tulsi Ginger Wellness Tea">
+              <span class="product-badge badge-sale">Sale</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="6" onclick="toggleWishlist('6','Tulsi Ginger Wellness Tea')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('6','Tulsi Ginger Wellness Tea',549,'tulsi-ginger-tea.png','Certified organic Tulsi Ginger Turmeric tea. Stress relieving, harmonizing and caffeine free.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Teas</div>
+              <div class="product-name"><a href="product-detail.html">Tulsi Ginger Wellness Tea</a></div>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-count">(189)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 680</span>LKR 549</div>
+                <div class="add-to-cart-btn" onclick="addToCart('6','Tulsi Ginger Wellness Tea',549,'tulsi-ginger-tea.png','Herbal Teas')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Pancha Karma Detox Kit -->
+          <div class="product-card" data-category="wellness-products" data-name="pancha karma detox kit" data-price="3800" data-rating="4">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/pancha-karma-detox.png" alt="Pancha Karma Detox Kit">
+              <span class="product-badge badge-new">New</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="7" onclick="toggleWishlist('7','Pancha Karma Detox Kit')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('7','Pancha Karma Detox Kit',3800,'pancha-karma-detox.png','Complete 7-day Ayurvedic Pancha Karma detox program with herbal pouches, oils and teas.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Wellness Products</div>
+              <div class="product-name"><a href="product-detail.html">Pancha Karma Detox Kit</a></div>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-count">(78)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 4,500</span>LKR 3,800</div>
+                <div class="add-to-cart-btn" onclick="addToCart('7','Pancha Karma Detox Kit',3800,'pancha-karma-detox.png','Wellness Products')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Kumkumadi Brightening Serum -->
+          <div class="product-card" data-category="skin-care" data-name="kumkumadi brightening serum" data-price="2650" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/kumkumadi-serum.png" alt="Kumkumadi Brightening Serum">
+              <span class="product-badge badge-sale">Sale</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="8" onclick="toggleWishlist('8','Kumkumadi Brightening Serum')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('8','Kumkumadi Brightening Serum',2650,'kumkumadi-serum.png','Kumkumadi Oil Face Serum with 100% natural ingredients. Brightens skin, fades dark spots and evens skin tone.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Skin Care</div>
+              <div class="product-name"><a href="product-detail.html">Kumkumadi Brightening Serum</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(234)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 3,200</span>LKR 2,650</div>
+                <div class="add-to-cart-btn" onclick="addToCart('8','Kumkumadi Brightening Serum',2650,'kumkumadi-serum.png','Skin Care')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. Brahmi Hair Growth Oil -->
+          <div class="product-card" data-category="herbal-oils" data-name="brahmi hair growth oil" data-price="1450" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/herbal-oils-category.png" alt="Brahmi Hair Growth Oil">
+              <span class="product-badge badge-organic">Organic</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="9" onclick="toggleWishlist('9','Brahmi Hair Growth Oil')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('9','Brahmi Hair Growth Oil',1450,'herbal-oils-category.png','Potent Brahmi-infused oil for accelerating hair growth and strengthening roots. Traditional Kerala recipe.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Oils</div>
+              <div class="product-name"><a href="product-detail.html">Brahmi Hair Growth Oil</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(98)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 1,450</div>
+                <div class="add-to-cart-btn" onclick="addToCart('9','Brahmi Hair Growth Oil',1450,'herbal-oils-category.png','Herbal Oils')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Rose & Sandalwood Face Pack -->
+          <div class="product-card" data-category="skin-care" data-name="rose sandalwood face pack" data-price="750" data-rating="4">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/rose-sandalwood-face-pack.png" alt="Rose & Sandalwood Face Pack">
+              <span class="product-badge badge-new">New</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="10" onclick="toggleWishlist('10','Rose & Sandalwood Face Pack')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('10','Rose & Sandalwood Face Pack',750,'rose-sandalwood-face-pack.png','100% Natural Sandal & Rose Face Pack. Improves complexion for all skin types. 50g.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Skin Care</div>
+              <div class="product-name"><a href="product-detail.html">Rose & Sandalwood Face Pack</a></div>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-count">(67)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 750</div>
+                <div class="add-to-cart-btn" onclick="addToCart('10','Rose & Sandalwood Face Pack',750,'rose-sandalwood-face-pack.png','Skin Care')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 11. Moringa & Mint Detox Tea -->
+          <div class="product-card" data-category="herbal-teas" data-name="moringa mint detox tea" data-price="499" data-rating="4">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/moringa-mint-tea.png" alt="Moringa & Mint Detox Tea">
+              <span class="product-badge badge-sale">Sale</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="11" onclick="toggleWishlist('11','Moringa & Mint Detox Tea')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('11','Moringa & Mint Detox Tea',499,'moringa-mint-tea.png','Premium Moringa Tea – 20 tea bags. Superfood packed, liver detox, anti-inflammatory and nutrient rich.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Herbal Teas</div>
+              <div class="product-name"><a href="product-detail.html">Moringa & Mint Detox Tea</a></div>
+              <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-count">(112)</span></div>
+              <div class="product-price-row">
+                <div class="product-price"><span class="old-price">LKR 580</span>LKR 499</div>
+                <div class="add-to-cart-btn" onclick="addToCart('11','Moringa & Mint Detox Tea',499,'moringa-mint-tea.png','Herbal Teas')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 12. Arjuna Heart Tonic -->
+          <div class="product-card" data-category="ayurvedic-medicines" data-name="arjuna heart tonic" data-price="1800" data-rating="5">
+            <div class="product-image-wrap">
+              <img class="product-img-real" src="images/ayurvedic-medicines-category.png" alt="Arjuna Heart Tonic">
+              <span class="product-badge badge-organic">Organic</span>
+              <div class="product-actions">
+                <div class="action-btn heart-btn" data-wishlist="12" onclick="toggleWishlist('12','Arjuna Heart Tonic')"><i class="far fa-heart"></i></div>
+                <div class="action-btn" onclick="openQuickView('12','Arjuna Heart Tonic',1800,'ayurvedic-medicines-category.png','Pure Arjuna bark extract – the Ayurvedic cardioprotective herb for healthy heart and blood pressure.')"><i class="far fa-eye"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category-label">Ayurvedic Medicines</div>
+              <div class="product-name"><a href="product-detail.html">Arjuna Heart Tonic</a></div>
+              <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(145)</span></div>
+              <div class="product-price-row">
+                <div class="product-price">LKR 1,800</div>
+                <div class="add-to-cart-btn" onclick="addToCart('12','Arjuna Heart Tonic',1800,'ayurvedic-medicines-category.png','Ayurvedic Medicines')"><i class="fas fa-plus"></i></div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /products-grid-page -->
+
+        <div id="no-results" style="display:none;text-align:center;padding:60px 20px;background:var(--white);border-radius:var(--radius-lg)">
+          <div style="font-size:3rem;margin-bottom:12px">🔍</div>
+          <h3 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:8px">No products found</h3>
+          <p style="color:var(--text-light);margin-bottom:20px">Try adjusting your filters or search term</p>
+          <button class="btn btn-primary" onclick="resetFilters()">Reset Filters</button>
+        </div>
+
+        <div class="pagination" id="pagination">
+          <div class="page-btn active">1</div>
+          <div class="page-btn">2</div>
+          <div class="page-btn">3</div>
+          <div class="page-btn">4</div>
+          <div class="page-btn"><i class="fas fa-chevron-right"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick View Modal -->
+<div class="modal-overlay" id="quick-view-modal">
+  <div class="modal-box">
+    <div class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></div>
+    <div class="modal-inner">
+      <div class="modal-image" style="overflow:hidden;min-height:300px">
+        <img id="modal-product-img" src="" alt="" style="width:100%;height:100%;object-fit:cover;min-height:300px">
+      </div>
+      <div class="modal-details">
+        <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-green);margin-bottom:8px">Kavindha Osu Sala</div>
+        <h2 class="modal-product-name" style="font-family:var(--font-heading);font-size:1.5rem;color:var(--dark-green);margin-bottom:12px"></h2>
+        <div class="modal-product-price" style="font-family:var(--font-heading);font-size:1.8rem;font-weight:700;color:var(--dark-green);margin-bottom:12px"></div>
+        <div style="color:var(--gold);font-size:1.1rem;margin-bottom:16px">★★★★★</div>
+        <p class="modal-product-desc" style="font-size:14px;color:var(--text-mid);line-height:1.8;margin-bottom:24px"></p>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:20px">
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid)"><i class="fas fa-leaf" style="color:var(--gold);width:18px;margin-top:2px"></i> 100% Natural & Organic</div>
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid)"><i class="fas fa-truck" style="color:var(--gold);width:18px;margin-top:2px"></i> Free delivery over LKR 5,000</div>
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid)"><i class="fas fa-undo" style="color:var(--gold);width:18px;margin-top:2px"></i> 30-Day hassle-free returns</div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-primary modal-add-cart" style="flex:1;justify-content:center"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          <a href="product-detail.html" class="btn btn-outline" style="flex:1;justify-content:center"><i class="fas fa-eye"></i> View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-name">KAVINDHA OSU SALA</span>
+        <span class="brand-sub">Ayurvedic Shop</span>
+        <p>Authentic Ayurveda since 2008. Pure, natural, trusted island-wide.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="products.html">All Products</a></li>
+        <li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a href="dashboard.html">My Account</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul>
+        <li><a href="products.html?cat=herbal-oils">Herbal Oils</a></li>
+        <li><a href="products.html?cat=herbal-powders">Herbal Powders</a></li>
+        <li><a href="products.html?cat=ayurvedic-medicines">Medicines</a></li>
+        <li><a href="products.html?cat=herbal-teas">Herbal Teas</a></li>
+        <li><a href="products.html?cat=wellness-products">Wellness</a></li>
+        <li><a href="products.html?cat=skin-care">Skin Care</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>45/B, Peradeniya Road, Kandy, Sri Lanka</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+94 77 123 4567</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@kavindha.lk</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 8:00 AM – 7:00 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="current-year"></span> Kavindha Osu Sala. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="back-to-top" id="back-to-top"><i class="fas fa-chevron-up"></i></div>
+
+<script src="js/script.js"></script>
+<script>
+document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobile-nav').classList.add('open'));
+document.getElementById('mobile-close').addEventListener('click',()=>document.getElementById('mobile-nav').classList.remove('open'));
+
+function filterChip(btn,cat){
+  document.querySelectorAll('.chip-btn').forEach(b=>b.classList.remove('active-chip'));
+  btn.classList.add('active-chip');
+  const cards=document.querySelectorAll('.product-card[data-category]');
+  let vis=0;
+  cards.forEach(c=>{const show=cat==='all'||c.dataset.category===cat;c.style.display=show?'':'none';if(show)vis++;});
+  updateCount(vis);checkNoResults(vis);
+}
+
+function liveSearch(q){
+  document.getElementById('sidebar-search').value=q;
+  document.getElementById('product-search-top').value=q;
+  const query=q.toLowerCase().trim();
+  const cards=document.querySelectorAll('.product-card[data-name]');
+  let vis=0;
+  cards.forEach(c=>{const show=!query||c.dataset.name.includes(query)||c.dataset.category.includes(query);c.style.display=show?'':'none';if(show)vis++;});
+  updateCount(vis);checkNoResults(vis);
+}
+
+function filterByPrice(max){
+  document.getElementById('price-max').textContent='LKR '+parseInt(max).toLocaleString();
+  const cards=document.querySelectorAll('.product-card[data-price]');
+  let vis=0;
+  cards.forEach(c=>{const show=parseFloat(c.dataset.price)<=parseInt(max);c.style.display=show?'':'none';if(show)vis++;});
+  updateCount(vis);checkNoResults(vis);
+}
+
+function filterRating(min){
+  const cards=document.querySelectorAll('.product-card[data-rating]');
+  let vis=0;
+  cards.forEach(c=>{const show=parseFloat(c.dataset.rating)>=min;c.style.display=show?'':'none';if(show)vis++;});
+  updateCount(vis);checkNoResults(vis);
+}
+
+document.querySelectorAll('.cat-filter').forEach(cb=>{
+  cb.addEventListener('change',()=>{
+    const checked=Array.from(document.querySelectorAll('.cat-filter:checked')).map(c=>c.value);
+    const cards=document.querySelectorAll('.product-card[data-category]');
+    let vis=0;
+    cards.forEach(c=>{const show=checked.length===0||checked.includes(c.dataset.category);c.style.display=show?'':'none';if(show)vis++;});
+    updateCount(vis);checkNoResults(vis);
+  });
+});
+
+function sortProducts(method){
+  const grid=document.getElementById('products-grid');
+  const cards=Array.from(grid.querySelectorAll('.product-card'));
+  cards.sort((a,b)=>{
+    const pa=parseFloat(a.dataset.price||0),pb=parseFloat(b.dataset.price||0);
+    const ra=parseFloat(a.dataset.rating||0),rb=parseFloat(b.dataset.rating||0);
+    if(method==='price-asc')return pa-pb;
+    if(method==='price-desc')return pb-pa;
+    if(method==='rating')return rb-ra;
+    if(method==='name-asc')return(a.dataset.name||'').localeCompare(b.dataset.name||'');
+    return 0;
+  });
+  cards.forEach(c=>grid.appendChild(c));
+}
+
+function setView(view,btn){
+  document.querySelectorAll('.view-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('products-grid').classList.toggle('list-view',view==='list');
+}
+
+function resetFilters(){
+  document.getElementById('sidebar-search').value='';
+  document.getElementById('product-search-top').value='';
+  document.querySelectorAll('.cat-filter').forEach(i=>i.checked=false);
+  document.querySelectorAll('input[name="rating"]').forEach(i=>i.checked=false);
+  document.querySelector('input[name="rating"][value="0"]').checked=true;
+  const r=document.getElementById('price-range');
+  if(r){r.value=10000;document.getElementById('price-max').textContent='LKR 10,000';}
+  document.querySelectorAll('.product-card').forEach(c=>c.style.display='');
+  document.querySelectorAll('.chip-btn').forEach(b=>b.classList.remove('active-chip'));
+  document.querySelector('.chip-btn[data-cat="all"]').classList.add('active-chip');
+  document.getElementById('sort-select').value='default';
+  const total=document.querySelectorAll('.product-card').length;
+  updateCount(total);checkNoResults(total);
+  showToast('All filters cleared','info');
+}
+
+function updateCount(n){const el=document.getElementById('results-count');if(el)el.textContent=`Showing ${n} product${n!==1?'s':''}`;}
+function checkNoResults(n){
+  document.getElementById('no-results').style.display=n===0?'block':'none';
+  document.getElementById('products-grid').style.display=n===0?'none':'';
+  document.getElementById('pagination').style.display=n===0?'none':'';
+}
+
+// Override openQuickView to show real images
+function openQuickView(id,name,price,image,desc){
+  const modal=document.getElementById('quick-view-modal');
+  if(!modal)return;
+  modal.querySelector('.modal-product-name').textContent=name;
+  modal.querySelector('.modal-product-price').textContent=`LKR ${parseFloat(price).toLocaleString()}`;
+  modal.querySelector('.modal-product-desc').textContent=desc;
+  const img=document.getElementById('modal-product-img');
+  if(img)img.src=image;
+  const addBtn=modal.querySelector('.modal-add-cart');
+  addBtn.onclick=()=>{addToCart(id,name,parseFloat(price),image,'');closeModal();};
+  modal.classList.add('active');
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  const params=new URLSearchParams(window.location.search);
+  const cat=params.get('cat');
+  if(cat){const btn=document.querySelector(`.chip-btn[data-cat="${cat}"]`);if(btn)filterChip(btn,cat);}
+  updateCount(document.querySelectorAll('.product-card').length);
+});
+
+document.querySelectorAll('.page-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.page-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>

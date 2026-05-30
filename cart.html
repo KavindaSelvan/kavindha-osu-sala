@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart – Kavindha Osu Sala</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="top-bar">🌿 Free shipping over LKR 5,000 &nbsp;|&nbsp; <a href="tel:+94771234567">+94 77 123 4567</a></div>
+<nav class="navbar scrolled">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🌿</div><div class="logo-text"><span class="brand-name">KAVINDHA</span><span class="brand-sub">Osu Sala</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign In</a>
+    </div>
+    <div class="hamburger" onclick="document.getElementById('mobile-nav').classList.add('open')"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-close" onclick="document.getElementById('mobile-nav').classList.remove('open')"><i class="fas fa-times"></i></div>
+  <a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+
+<section class="page-hero" style="padding:100px 0 48px">
+  <h1>Shopping Cart</h1>
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Cart</span></div>
+</section>
+
+<section class="cart-page">
+  <div class="container">
+    <div class="cart-layout">
+      <!-- Cart Items -->
+      <div class="cart-items">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px">
+          <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.3rem">Your Items</h3>
+          <button onclick="if(confirm('Clear all items?')){cart=[];saveCart();renderCart();}" style="font-size:13px;color:#e05252;cursor:pointer;background:none;border:none;">Clear Cart</button>
+        </div>
+        <div id="cart-items-list">
+          <!-- Rendered by JS -->
+          <div style="text-align:center;padding:60px 20px;background:var(--white);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)">
+            <div style="font-size:3rem;margin-bottom:16px">🛒</div>
+            <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.4rem;margin-bottom:8px">Your cart is empty</h3>
+            <p style="color:var(--text-light);margin-bottom:24px">Add some wonderful Ayurvedic products!</p>
+            <a href="products.html" class="btn btn-primary">Browse Products</a>
+          </div>
+        </div>
+
+        <!-- Continue Shopping -->
+        <div style="margin-top:20px">
+          <a href="products.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Continue Shopping</a>
+        </div>
+
+        <!-- You May Also Like -->
+        <div style="margin-top:48px">
+          <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.2rem;margin-bottom:20px">You May Also Like</h3>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+            <div class="product-card" style="box-shadow:none;border:1.5px solid #e8e4d8">
+              <div class="product-image-wrap" style="height:160px"><div style="width:100%;height:100%;background:linear-gradient(135deg,#e8dfc8,#c8b890);display:flex;align-items:center;justify-content:center;font-size:2.5rem">🌿</div></div>
+              <div class="product-info">
+                <div class="product-name" style="font-size:0.9rem"><a href="product-detail.html">Triphala Powder</a></div>
+                <div class="product-price-row"><div class="product-price" style="font-size:1rem">LKR 850</div><div class="add-to-cart-btn" onclick="addToCart('3','Triphala Powder',850,'','Herbal Powders')"><i class="fas fa-plus"></i></div></div>
+              </div>
+            </div>
+            <div class="product-card" style="box-shadow:none;border:1.5px solid #e8e4d8">
+              <div class="product-image-wrap" style="height:160px"><div style="width:100%;height:100%;background:linear-gradient(135deg,#c8e8d0,#8aba98);display:flex;align-items:center;justify-content:center;font-size:2.5rem">🍵</div></div>
+              <div class="product-info">
+                <div class="product-name" style="font-size:0.9rem"><a href="product-detail.html">Tulsi Ginger Tea</a></div>
+                <div class="product-price-row"><div class="product-price" style="font-size:1rem">LKR 549</div><div class="add-to-cart-btn" onclick="addToCart('6','Tulsi Ginger Wellness Tea',549,'','Herbal Teas')"><i class="fas fa-plus"></i></div></div>
+              </div>
+            </div>
+            <div class="product-card" style="box-shadow:none;border:1.5px solid #e8e4d8">
+              <div class="product-image-wrap" style="height:160px"><div style="width:100%;height:100%;background:linear-gradient(135deg,#f7e8d0,#e8c880);display:flex;align-items:center;justify-content:center;font-size:2.5rem">✨</div></div>
+              <div class="product-info">
+                <div class="product-name" style="font-size:0.9rem"><a href="product-detail.html">Kumkumadi Serum</a></div>
+                <div class="product-price-row"><div class="product-price" style="font-size:1rem">LKR 2,650</div><div class="add-to-cart-btn" onclick="addToCart('8','Kumkumadi Serum',2650,'','Skin Care')"><i class="fas fa-plus"></i></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Summary -->
+      <div class="cart-summary">
+        <div class="summary-card">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Subtotal</span><span id="summary-subtotal">LKR 0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span id="summary-shipping">LKR 350</span></div>
+          <div class="summary-row"><span style="color:var(--sage-green)">Discount</span><span id="summary-discount" style="color:var(--sage-green)">−LKR 0</span></div>
+          <div class="summary-row total"><span>Total</span><span id="summary-total">LKR 0.00</span></div>
+
+          <div style="margin:16px 0;padding:12px;background:rgba(58,170,106,0.08);border-radius:var(--radius-md);border:1px solid rgba(58,170,106,0.2)">
+            <div style="font-size:12px;color:var(--forest-green);font-weight:600"><i class="fas fa-tag" style="margin-right:6px"></i>Coupon Code</div>
+            <div class="coupon-box" style="margin-top:10px;margin-bottom:0">
+              <input type="text" id="coupon-input" placeholder="Enter code (e.g. AYUR10)">
+              <button class="btn btn-primary btn-sm" onclick="applyCoupon()">Apply</button>
+            </div>
+            <div style="font-size:11px;color:var(--text-light);margin-top:6px">Try: AYUR10, HEAL20, FIRST15</div>
+          </div>
+
+          <a href="checkout.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;font-size:15px">
+            <i class="fas fa-lock"></i> Proceed to Checkout
+          </a>
+          <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;font-size:12px;color:var(--text-light)">
+            <i class="fas fa-shield-alt" style="color:var(--sage-green)"></i> Secure & Encrypted Checkout
+          </div>
+        </div>
+
+        <div class="summary-card" style="margin-top:16px">
+          <h3 style="font-size:1rem">We Accept</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+            <div style="padding:6px 14px;background:var(--cream);border-radius:6px;font-size:11px;font-weight:600;color:var(--text-mid)">💳 VISA</div>
+            <div style="padding:6px 14px;background:var(--cream);border-radius:6px;font-size:11px;font-weight:600;color:var(--text-mid)">💳 Master</div>
+            <div style="padding:6px 14px;background:var(--cream);border-radius:6px;font-size:11px;font-weight:600;color:var(--text-mid)">🅿️ PayPal</div>
+            <div style="padding:6px 14px;background:var(--cream);border-radius:6px;font-size:11px;font-weight:600;color:var(--text-mid)">🚚 COD</div>
+          </div>
+        </div>
+
+        <div class="summary-card" style="margin-top:16px;background:var(--mint);border:none">
+          <div style="display:flex;gap:12px;align-items:flex-start">
+            <span style="font-size:1.3rem">🚚</span>
+            <div>
+              <div style="font-weight:600;color:var(--dark-green);font-size:14px;margin-bottom:4px">Free Shipping Available!</div>
+              <div style="font-size:13px;color:var(--forest-green)">Add more items to reach LKR 5,000 and get free shipping island-wide.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#0d1f15;padding:24px 0;margin-top:60px">
+  <div class="container"><div class="footer-bottom" style="border:none">
+    <span style="color:rgba(255,255,255,0.4);font-size:13px">© <span class="current-year"></span> Kavindha Osu Sala. All rights reserved.</span>
+    <div style="display:flex;gap:16px"><a href="index.html" style="color:rgba(255,255,255,0.4);font-size:13px">Home</a><a href="products.html" style="color:rgba(255,255,255,0.4);font-size:13px">Products</a></div>
+  </div></div>
+</footer>
+<div class="back-to-top"><i class="fas fa-chevron-up"></i></div>
+<script src="js/script.js"></script>
+</body>
+</html>

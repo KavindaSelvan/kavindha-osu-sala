@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Detail – Kavindha Osu Sala</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="top-bar">🌿 Free shipping over LKR 5,000 &nbsp;|&nbsp; <a href="tel:+94771234567">+94 77 123 4567</a></div>
+<nav class="navbar scrolled">
+  <div class="navbar-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-icon">🌿</div><div class="logo-text"><span class="brand-name">KAVINDHA</span><span class="brand-sub">Osu Sala</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="products.html" class="active">Products</a></li>
+      <li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="cart.html" class="nav-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign In</a>
+    </div>
+    <div class="hamburger" onclick="document.getElementById('mobile-nav').classList.add('open')"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <div class="mobile-nav-close" onclick="document.getElementById('mobile-nav').classList.remove('open')"><i class="fas fa-times"></i></div>
+  <a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</div>
+
+<section class="page-hero" style="padding:100px 0 48px">
+  <h1 id="page-product-name">Neem & Coconut Herbal Oil</h1>
+  <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="products.html">Products</a><span>/</span><span>Product Detail</span></div>
+</section>
+
+<section class="product-details-page">
+  <div class="container">
+    <div class="product-details-layout">
+
+      <!-- Gallery -->
+      <div class="product-gallery reveal">
+        <div class="gallery-main">
+          <img id="main-img" src="images/herbal-oils-category.png" alt="Neem & Coconut Herbal Oil" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <div class="gallery-thumbs">
+          <div class="gallery-thumb active" onclick="switchThumb(this)">
+            <img src="images/herbal-oils-category.png" alt="View 1" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <div class="gallery-thumb" onclick="switchThumb(this)">
+            <img src="images/skincare-category.png" alt="View 2" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <div class="gallery-thumb" onclick="switchThumb(this)">
+            <img src="images/ashwagandha-powder.png" alt="View 3" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <div class="gallery-thumb" onclick="switchThumb(this)">
+            <img src="images/wellness-category.png" alt="View 4" style="width:100%;height:100%;object-fit:cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="product-details-info reveal reveal-delay-1">
+        <div style="display:flex;gap:8px;margin-bottom:12px">
+          <span class="product-badge badge-sale" style="position:static">Sale</span>
+          <span class="product-badge badge-organic" style="position:static">Organic</span>
+        </div>
+        <div style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-green);margin-bottom:8px">Herbal Oils</div>
+        <div class="product-name" style="font-size:2rem;margin-bottom:12px">Neem & Coconut Herbal Oil</div>
+        <div class="product-rating" style="margin-bottom:16px">
+          <span class="stars" style="font-size:16px">★★★★★</span>
+          <span class="rating-count">(124 reviews)</span>
+          <span style="color:var(--sage-green);font-size:13px;margin-left:8px">✓ In Stock (48 units)</span>
+        </div>
+        <div class="product-price-detail">
+          <span class="old">LKR 1,850</span>LKR 1,499 <span class="discount">19% OFF</span>
+        </div>
+        <p style="font-size:14px;color:var(--text-mid);line-height:1.9;margin-bottom:20px">Traditional cold-pressed blend of neem and virgin coconut oil, infused with 12 Ayurvedic herbs. Ideal for hair growth, scalp nourishment and treating dandruff. Crafted using a 3-day slow-infusion method to preserve full herbal potency.</p>
+
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:20px">
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid);align-items:center"><i class="fas fa-leaf" style="color:var(--gold);width:20px"></i> 100% Natural & Organic Ingredients</div>
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid);align-items:center"><i class="fas fa-flask" style="color:var(--gold);width:20px"></i> Lab Tested for Purity & Potency</div>
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid);align-items:center"><i class="fas fa-shipping-fast" style="color:var(--gold);width:20px"></i> Free Delivery on orders over LKR 5,000</div>
+          <div style="display:flex;gap:8px;font-size:13px;color:var(--text-mid);align-items:center"><i class="fas fa-undo" style="color:var(--gold);width:20px"></i> 30-Day Return & Exchange Policy</div>
+        </div>
+
+        <div style="margin-bottom:16px">
+          <label style="font-size:13px;font-weight:600;color:var(--text-mid);display:block;margin-bottom:8px">Size / Volume</label>
+          <div style="display:flex;gap:8px">
+            <button style="padding:8px 18px;border:2px solid var(--forest-green);border-radius:var(--radius-md);background:var(--forest-green);color:white;font-size:13px;cursor:pointer">100ml</button>
+            <button style="padding:8px 18px;border:2px solid #e0ded6;border-radius:var(--radius-md);background:white;font-size:13px;cursor:pointer">200ml</button>
+            <button style="padding:8px 18px;border:2px solid #e0ded6;border-radius:var(--radius-md);background:white;font-size:13px;cursor:pointer">500ml</button>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px">
+          <label style="font-size:13px;font-weight:600;color:var(--text-mid)">Quantity</label>
+          <div class="qty-control">
+            <div class="qty-btn" onclick="changeQty(-1)">−</div>
+            <input class="qty-input" id="detail-qty" value="1" readonly>
+            <div class="qty-btn" onclick="changeQty(1)">+</div>
+          </div>
+        </div>
+
+        <div class="product-detail-actions">
+          <button class="btn btn-primary btn-lg" onclick="addDetailToCart()"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+          <button class="btn btn-outline btn-lg" onclick="toggleWishlist('1','Neem & Coconut Herbal Oil')"><i class="far fa-heart"></i> Wishlist</button>
+        </div>
+
+        <div style="display:flex;gap:16px;margin-top:20px;padding-top:20px;border-top:1px solid #e8e4d8">
+          <span style="font-size:13px;color:var(--text-light)">Share:</span>
+          <a href="#" style="color:var(--forest-green)"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" style="color:var(--forest-green)"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" style="color:var(--forest-green)"><i class="fab fa-instagram"></i></a>
+          <a href="#" style="color:var(--forest-green)"><i class="fas fa-link"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="product-tabs reveal" style="margin-top:60px">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="tab-desc">Description</button>
+        <button class="tab-btn" data-tab="tab-ingredients">Ingredients</button>
+        <button class="tab-btn" data-tab="tab-benefits">Benefits & Usage</button>
+        <button class="tab-btn" data-tab="tab-reviews">Reviews (124)</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-desc">
+        <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.3rem;margin-bottom:14px">About This Product</h3>
+        <p>Our Neem & Coconut Herbal Oil is crafted using traditional cold-pressing techniques that have been used in Sri Lankan Ayurvedic pharmacies for centuries. The base is pure, cold-pressed virgin coconut oil – harvested from mature coconuts and processed without heat to preserve all natural nutrients.</p>
+        <br>
+        <p>To this premium base, we add carefully selected and sun-dried neem leaves, along with 11 other powerful Ayurvedic herbs including Amla (Indian gooseberry), Brahmi, Bhringraj, Curry leaves, and more. The herbs are slowly infused over 72 hours at a controlled low temperature, allowing full extraction of all bioactive compounds.</p>
+        <br>
+        <p>The result is a deeply nourishing, potent herbal oil that addresses the root causes of hair problems – not just the symptoms. Regular use strengthens hair follicles, nourishes the scalp, prevents premature greying, and promotes healthy, lustrous hair growth.</p>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px">
+          <div style="background:var(--mint);border-radius:var(--radius-md);padding:16px;text-align:center"><div style="font-size:1.5rem;margin-bottom:8px">🏭</div><strong style="font-size:13px;color:var(--dark-green)">GMP Certified</strong><p style="font-size:12px;color:var(--text-light);margin-top:4px">Production facility</p></div>
+          <div style="background:var(--mint);border-radius:var(--radius-md);padding:16px;text-align:center"><div style="font-size:1.5rem;margin-bottom:8px">🧪</div><strong style="font-size:13px;color:var(--dark-green)">Lab Tested</strong><p style="font-size:12px;color:var(--text-light);margin-top:4px">Every batch verified</p></div>
+          <div style="background:var(--mint);border-radius:var(--radius-md);padding:16px;text-align:center"><div style="font-size:1.5rem;margin-bottom:8px">🌿</div><strong style="font-size:13px;color:var(--dark-green)">100% Organic</strong><p style="font-size:12px;color:var(--text-light);margin-top:4px">No artificial additives</p></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-ingredients">
+        <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.3rem;margin-bottom:14px">Full Ingredients List</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--gold)"><strong style="font-size:13px;color:var(--dark-green)">Virgin Coconut Oil</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">Base carrier oil (primary)</span></div>
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--gold)"><strong style="font-size:13px;color:var(--dark-green)">Neem (Azadirachta indica)</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">Anti-bacterial, anti-fungal</span></div>
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--forest-green)"><strong style="font-size:13px;color:var(--dark-green)">Amla (Emblica officinalis)</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">Vitamin C, prevents greying</span></div>
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--forest-green)"><strong style="font-size:13px;color:var(--dark-green)">Brahmi (Bacopa monnieri)</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">Strengthens hair follicles</span></div>
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--sage-green)"><strong style="font-size:13px;color:var(--dark-green)">Bhringraj (Eclipta alba)</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">The king of hair herbs</span></div>
+          <div style="padding:12px 16px;background:var(--cream);border-radius:var(--radius-md);border-left:3px solid var(--sage-green)"><strong style="font-size:13px;color:var(--dark-green)">Curry Leaves (Murraya koenigii)</strong><span style="display:block;font-size:12px;color:var(--text-light);margin-top:2px">Hair growth stimulant</span></div>
+        </div>
+        <p style="font-size:12px;color:var(--text-light);margin-top:16px;font-style:italic">* All herbs are organically grown and sustainably harvested. No artificial fragrances, colors, or preservatives.</p>
+      </div>
+
+      <div class="tab-panel" id="tab-benefits">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px">
+          <div>
+            <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.3rem;margin-bottom:14px">Key Benefits</h3>
+            <ul style="display:flex;flex-direction:column;gap:10px">
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Promotes healthy hair growth & prevents hair fall</li>
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Reduces dandruff and scalp inflammation</li>
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Deeply nourishes and conditions the scalp</li>
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Prevents premature greying</li>
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Adds natural shine and lustre to hair</li>
+              <li style="display:flex;gap:10px;font-size:14px;color:var(--text-mid)"><span style="color:var(--gold);font-size:16px">✓</span> Strengthens hair roots and reduces breakage</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="font-family:var(--font-heading);color:var(--dark-green);font-size:1.3rem;margin-bottom:14px">How to Use</h3>
+            <ol style="display:flex;flex-direction:column;gap:12px;padding-left:20px">
+              <li style="font-size:14px;color:var(--text-mid);line-height:1.7"><strong>Warm the oil:</strong> Place the bottle in warm water for 2-3 minutes to make it more effective.</li>
+              <li style="font-size:14px;color:var(--text-mid);line-height:1.7"><strong>Apply to scalp:</strong> Part your hair into sections and apply directly to the scalp using your fingertips.</li>
+              <li style="font-size:14px;color:var(--text-mid);line-height:1.7"><strong>Massage gently:</strong> Using circular motions, massage the scalp for 5-10 minutes to improve circulation.</li>
+              <li style="font-size:14px;color:var(--text-mid);line-height:1.7"><strong>Leave on:</strong> Minimum 1-2 hours. For best results, leave overnight and wash in the morning.</li>
+              <li style="font-size:14px;color:var(--text-mid);line-height:1.7"><strong>Wash off:</strong> Use a mild herbal shampoo. Repeat 2-3 times per week.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-reviews">
+        <div style="display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:start">
+          <div style="text-align:center;background:var(--cream);padding:32px;border-radius:var(--radius-lg)">
+            <div style="font-family:var(--font-heading);font-size:4rem;font-weight:700;color:var(--dark-green);line-height:1">4.8</div>
+            <div style="color:var(--gold);font-size:1.2rem;margin:8px 0">★★★★★</div>
+            <div style="font-size:13px;color:var(--text-light)">Based on 124 reviews</div>
+            <div style="margin-top:20px;display:flex;flex-direction:column;gap:8px">
+              <div style="display:flex;align-items:center;gap:8px;font-size:12px"><span>5★</span><div style="flex:1;height:6px;background:#e0ded6;border-radius:3px"><div style="width:78%;height:100%;background:var(--gold);border-radius:3px"></div></div><span>78%</span></div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12px"><span>4★</span><div style="flex:1;height:6px;background:#e0ded6;border-radius:3px"><div style="width:16%;height:100%;background:var(--gold);border-radius:3px"></div></div><span>16%</span></div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12px"><span>3★</span><div style="flex:1;height:6px;background:#e0ded6;border-radius:3px"><div style="width:4%;height:100%;background:var(--gold);border-radius:3px"></div></div><span>4%</span></div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12px"><span>2★</span><div style="flex:1;height:6px;background:#e0ded6;border-radius:3px"><div style="width:1%;height:100%;background:var(--gold);border-radius:3px"></div></div><span>1%</span></div>
+              <div style="display:flex;align-items:center;gap:8px;font-size:12px"><span>1★</span><div style="flex:1;height:6px;background:#e0ded6;border-radius:3px"><div style="width:1%;height:100%;background:var(--gold);border-radius:3px"></div></div><span>1%</span></div>
+            </div>
+          </div>
+          <div>
+            <div style="display:flex;flex-direction:column;gap:20px;margin-bottom:28px">
+              <div style="padding:20px;background:var(--cream);border-radius:var(--radius-lg)">
+                <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+                  <div><strong style="color:var(--dark-green)">Dilani Wickrama</strong> <span style="font-size:11px;color:var(--text-light);margin-left:8px">✓ Verified Purchase</span></div>
+                  <div style="color:var(--gold)">★★★★★</div>
+                </div>
+                <p style="font-size:14px;color:var(--text-mid);line-height:1.7">"My hair fall has reduced dramatically in just 4 weeks! The oil smells amazing and natural. Worth every rupee."</p>
+                <div style="font-size:11px;color:var(--text-light);margin-top:8px">January 2025</div>
+              </div>
+              <div style="padding:20px;background:var(--cream);border-radius:var(--radius-lg)">
+                <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+                  <div><strong style="color:var(--dark-green)">Kasun Perera</strong> <span style="font-size:11px;color:var(--text-light);margin-left:8px">✓ Verified Purchase</span></div>
+                  <div style="color:var(--gold)">★★★★★</div>
+                </div>
+                <p style="font-size:14px;color:var(--text-mid);line-height:1.7">"Been using this for 3 months now. Scalp dandruff is 90% gone and hair is noticeably thicker. Authentic product!"</p>
+                <div style="font-size:11px;color:var(--text-light);margin-top:8px">February 2025</div>
+              </div>
+            </div>
+            <div style="background:var(--white);border:1.5px solid #e0ded6;border-radius:var(--radius-lg);padding:24px">
+              <h4 style="font-family:var(--font-heading);color:var(--dark-green);margin-bottom:16px">Write a Review</h4>
+              <div style="display:flex;gap:4px;margin-bottom:16px;font-size:1.4rem;color:#e0ded6;cursor:pointer" class="star-rating-input" id="review-stars">
+                <i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+              </div>
+              <div class="form-group" style="margin-bottom:12px"><input type="text" placeholder="Your name" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);outline:none"></div>
+              <div class="form-group" style="margin-bottom:12px"><textarea placeholder="Write your review..." rows="3" style="width:100%;padding:10px 14px;border:1.5px solid #e0ded6;border-radius:var(--radius-md);outline:none;resize:vertical;font-family:inherit"></textarea></div>
+              <button class="btn btn-primary" onclick="showToast('Review submitted! It will appear after approval.','success')">Submit Review</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div style="margin-top:64px" class="reveal">
+      <h2 class="section-title" style="margin-bottom:32px">Related Products</h2>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-image-wrap"><div style="width:100%;height:100%;background:#fff"><img src="images/herbal-oils-category.png" alt="Brahmi Hair Oil" style="width:100%;height:100%;object-fit:cover"></div></div>
+          <div class="product-info">
+            <div class="product-category-label">Herbal Oils</div>
+            <div class="product-name"><a href="product-detail.html">Brahmi Hair Growth Oil</a></div>
+            <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(98)</span></div>
+            <div class="product-price-row"><div class="product-price">LKR 1,450</div><div class="add-to-cart-btn" onclick="addToCart('9','Brahmi Hair Growth Oil',1450,'','Herbal Oils')"><i class="fas fa-plus"></i></div></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image-wrap"><div style="width:100%;height:100%;background:#fff"><img src="images/skincare-category.png" alt="Sesame Oil" style="width:100%;height:100%;object-fit:cover"></div></div>
+          <div class="product-info">
+            <div class="product-category-label">Herbal Oils</div>
+            <div class="product-name"><a href="product-detail.html">Sesame & Turmeric Body Oil</a></div>
+            <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(87)</span></div>
+            <div class="product-price-row"><div class="product-price">LKR 1,650</div><div class="add-to-cart-btn" onclick="addToCart('2','Sesame & Turmeric Body Oil',1650,'','Herbal Oils')"><i class="fas fa-plus"></i></div></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image-wrap"><div style="width:100%;height:100%;background:#fff"><img src="images/ashwagandha-powder.png" alt="Triphala" style="width:100%;height:100%;object-fit:cover"></div></div>
+          <div class="product-info">
+            <div class="product-category-label">Herbal Powders</div>
+            <div class="product-name"><a href="product-detail.html">Triphala Powder</a></div>
+            <div class="product-rating"><span class="stars">★★★★★</span><span class="rating-count">(203)</span></div>
+            <div class="product-price-row"><div class="product-price">LKR 850</div><div class="add-to-cart-btn" onclick="addToCart('3','Triphala Powder',850,'','Herbal Powders')"><i class="fas fa-plus"></i></div></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image-wrap"><div style="width:100%;height:100%;background:#fff"><img src="images/tulsi-ginger-tea.png" alt="Tulsi Tea" style="width:100%;height:100%;object-fit:cover"></div></div>
+          <div class="product-info">
+            <div class="product-category-label">Herbal Teas</div>
+            <div class="product-name"><a href="product-detail.html">Tulsi Ginger Wellness Tea</a></div>
+            <div class="product-rating"><span class="stars">★★★★☆</span><span class="rating-count">(189)</span></div>
+            <div class="product-price-row"><div class="product-price"><span class="old-price">LKR 680</span> LKR 549</div><div class="add-to-cart-btn" onclick="addToCart('6','Tulsi Ginger Wellness Tea',549,'','Herbal Teas')"><i class="fas fa-plus"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#0d1f15;color:rgba(255,255,255,0.5)">
+  <div class="container"><div class="footer-bottom" style="border-top:1px solid rgba(255,255,255,0.08)">
+    <span>© <span class="current-year"></span> Kavindha Osu Sala. All rights reserved.</span>
+  </div></div>
+</footer>
+<div class="back-to-top"><i class="fas fa-chevron-up"></i></div>
+<script src="js/script.js"></script>
+<script>
+function switchThumb(el, emoji, bg) {
+  document.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('main-img').style.background = bg;
+  document.getElementById('main-img').textContent = emoji;
+}
+function changeQty(delta) {
+  const input = document.getElementById('detail-qty');
+  const val = Math.max(1, parseInt(input.value) + delta);
+  input.value = val;
+}
+function addDetailToCart() {
+  const qty = parseInt(document.getElementById('detail-qty').value);
+  for (let i = 0; i < qty; i++) addToCart('1','Neem & Coconut Herbal Oil',1499,'','Herbal Oils');
+  if (qty > 1) { cart.find(x=>x.id==='1').qty = qty; saveCart(); }
+}
+</script>
+</body>
+</html>
